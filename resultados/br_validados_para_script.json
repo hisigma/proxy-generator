@@ -1,0 +1,18 @@
+{
+  "context": {
+    "protocol": "http",
+    "target_url": "https://example.com/",
+    "expected_text": "Example Domain",
+    "max_latency_ms": 8000,
+    "confirmations": 2,
+    "distinct_exits": true,
+    "direct_ips": [
+      "179.125.157.87"
+    ]
+  },
+  "tested": 0,
+  "saved": 0,
+  "failures": {},
+  "sources": {},
+  "approved": []
+}

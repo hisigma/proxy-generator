@@ -1,0 +1,29 @@
+{
+  "context": {
+    "protocol": "http",
+    "target_url": "https://www.python.org/",
+    "expected_text": "Welcome to Python.org",
+    "max_latency_ms": 10000,
+    "confirmations": 2,
+    "distinct_exits": true,
+    "direct_ips": [
+      "179.125.157.87"
+    ]
+  },
+  "tested": 324,
+  "saved": 0,
+  "failures": {
+    "autenticacao": 2,
+    "timeout": 254,
+    "conexao_recusada": 63,
+    "negociacao_proxy": 5
+  },
+  "sources": {
+    "Spys.one BR": {
+      "tested": 324,
+      "valid": 0,
+      "saved": 0
+    }
+  },
+  "approved": []
+}

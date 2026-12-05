@@ -1,0 +1,61 @@
+{
+  "context": {
+    "protocol": "socks4",
+    "target_url": "https://www.python.org/",
+    "expected_text": "Welcome to Python.org",
+    "max_latency_ms": 10000,
+    "confirmations": 2,
+    "distinct_exits": true,
+    "direct_ips": [
+      "179.125.157.87"
+    ]
+  },
+  "tested": 34,
+  "saved": 1,
+  "failures": {
+    "negociacao_proxy": 6,
+    "timeout": 27
+  },
+  "sources": {
+    "FreeProxy.World BR": {
+      "tested": 34,
+      "valid": 1,
+      "saved": 1
+    },
+    "Proxy5 BR": {
+      "tested": 16,
+      "valid": 0,
+      "saved": 0
+    }
+  },
+  "approved": [
+    {
+      "ok": true,
+      "latency_ms": 1497.464799998852,
+      "exit_ip": "179.189.246.165",
+      "error": null,
+      "stage": null,
+      "target_status": 200,
+      "target_url": "https://www.python.org/",
+      "identity_services": [
+        "www.cloudflare.com",
+        "api.ipify.org"
+      ],
+      "samples_ms": [
+        1497.464799998852,
+        506.995800002187
+      ],
+      "median_ms": 1002.2303000005195,
+      "jitter_ms": 990.4689999966649,
+      "content_verified": true,
+      "checked_at": "2026-11-20T05:57:58.913392+00:00",
+      "proxy": "179.189.246.165:5432",
+      "selected": true,
+      "sources": [
+        "FreeProxy.World BR"
+      ],
+      "proxy_url": "socks4://179.189.246.165:5432",
+      "confirmations": 2
+    }
+  ]
+}

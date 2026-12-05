@@ -1,0 +1,2 @@
+﻿proxy_url,exit_ip,latency_ms,median_ms,jitter_ms,confirmations,target_status,sources,checked_at
+socks4://179.189.248.125:5432,179.189.248.125,1545.388999998977,1526.3416999987385,38.09460000047693,2,200,"FreeProxy.World BR, Proxy5 BR",2026-11-20T05:58:46.374523+00:00

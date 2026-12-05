@@ -1,0 +1,54 @@
+{
+  "context": {
+    "protocol": "socks4",
+    "target_url": "https://www.python.org/",
+    "expected_text": "Welcome to Python.org",
+    "max_latency_ms": 5000,
+    "confirmations": 2,
+    "distinct_exits": true,
+    "direct_ips": [
+      "179.125.157.87"
+    ]
+  },
+  "tested": 226,
+  "saved": 0,
+  "failures": {
+    "conexao_recusada": 28,
+    "timeout": 180,
+    "negociacao_proxy": 2,
+    "certificado_invalido": 16
+  },
+  "sources": {
+    "ProxySpace BR": {
+      "tested": 211,
+      "valid": 0,
+      "saved": 0
+    },
+    "Privasto BR": {
+      "tested": 2,
+      "valid": 0,
+      "saved": 0
+    },
+    "Rola IP BR": {
+      "tested": 2,
+      "valid": 0,
+      "saved": 0
+    },
+    "ProxyScrape BR": {
+      "tested": 2,
+      "valid": 0,
+      "saved": 0
+    },
+    "Scrappey BR": {
+      "tested": 1,
+      "valid": 0,
+      "saved": 0
+    },
+    "ProxyLister BR": {
+      "tested": 15,
+      "valid": 0,
+      "saved": 0
+    }
+  },
+  "approved": []
+}

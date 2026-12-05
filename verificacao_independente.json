@@ -1,0 +1,83 @@
+[
+  {
+    "protocol": "http",
+    "proxy": "91.134.141.4:3128",
+    "approved": true,
+    "exit_ip": "91.134.141.4",
+    "latency_ms": 1010.8,
+    "checked_utc": "2026-11-20T04:23:43.383922+00:00",
+    "error": ""
+  },
+  {
+    "protocol": "http",
+    "proxy": "206.135.47.106:999",
+    "approved": false,
+    "exit_ip": null,
+    "latency_ms": 8016.4,
+    "checked_utc": "2026-11-20T04:23:50.406754+00:00",
+    "error": "curl: (28) Connection timed out after 8016 milliseconds"
+  },
+  {
+    "protocol": "http",
+    "proxy": "31.24.252.97:8080",
+    "approved": false,
+    "exit_ip": null,
+    "latency_ms": 8014.98,
+    "checked_utc": "2026-11-20T04:23:50.643319+00:00",
+    "error": "curl: (28) Connection timed out after 8014 milliseconds"
+  },
+  {
+    "protocol": "socks4",
+    "proxy": "81.228.44.187:65530",
+    "approved": false,
+    "exit_ip": null,
+    "latency_ms": 8008.88,
+    "checked_utc": "2026-11-20T04:23:51.588386+00:00",
+    "error": "curl: (28) Connection timed out after 8008 milliseconds"
+  },
+  {
+    "protocol": "socks4",
+    "proxy": "99.56.147.242:53096",
+    "approved": false,
+    "exit_ip": null,
+    "latency_ms": 8014.16,
+    "checked_utc": "2026-11-20T04:23:58.643166+00:00",
+    "error": "curl: (28) Connection timed out after 8014 milliseconds"
+  },
+  {
+    "protocol": "socks4",
+    "proxy": "46.98.192.116:5678",
+    "approved": false,
+    "exit_ip": null,
+    "latency_ms": 8004.43,
+    "checked_utc": "2026-11-20T04:23:58.950562+00:00",
+    "error": "curl: (28) Connection timed out after 8004 milliseconds"
+  },
+  {
+    "protocol": "socks5",
+    "proxy": "47.251.249.48:7777",
+    "approved": true,
+    "exit_ip": "47.251.249.48",
+    "latency_ms": 2146.13,
+    "checked_utc": "2026-11-20T04:23:54.421434+00:00",
+    "error": ""
+  },
+  {
+    "protocol": "socks5",
+    "proxy": "113.249.111.67:1080",
+    "approved": true,
+    "exit_ip": "113.249.111.67",
+    "latency_ms": 3085.23,
+    "checked_utc": "2026-11-20T04:23:57.684657+00:00",
+    "error": ""
+  },
+  {
+    "protocol": "socks5",
+    "proxy": "43.153.84.220:9050",
+    "approved": false,
+    "exit_ip": null,
+    "latency_ms": 8007.18,
+    "checked_utc": "2026-11-20T04:24:06.193277+00:00",
+    "error": "curl: (28) Connection timed out after 8007 milliseconds"
+  }
+]

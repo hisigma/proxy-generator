@@ -1,0 +1,28 @@
+{
+  "context": {
+    "protocol": "http",
+    "target_url": "https://www.python.org/",
+    "expected_text": "Welcome to Python.org",
+    "max_latency_ms": 10000,
+    "confirmations": 2,
+    "distinct_exits": true,
+    "direct_ips": [
+      "179.125.157.87"
+    ]
+  },
+  "tested": 22,
+  "saved": 0,
+  "failures": {
+    "certificado_invalido": 1,
+    "conexao_recusada": 3,
+    "timeout": 18
+  },
+  "sources": {
+    "arquivos": {
+      "tested": 22,
+      "valid": 0,
+      "saved": 0
+    }
+  },
+  "approved": []
+}

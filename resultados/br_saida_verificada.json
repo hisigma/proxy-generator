@@ -1,0 +1,27 @@
+{
+  "context": {
+    "protocol": "http",
+    "target_url": null,
+    "expected_text": null,
+    "max_latency_ms": 8000,
+    "confirmations": 2,
+    "distinct_exits": true,
+    "direct_ips": [
+      "179.125.157.87"
+    ]
+  },
+  "tested": 2,
+  "saved": 0,
+  "failures": {
+    "autenticacao": 1,
+    "timeout": 1
+  },
+  "sources": {
+    "arquivos": {
+      "tested": 2,
+      "valid": 0,
+      "saved": 0
+    }
+  },
+  "approved": []
+}

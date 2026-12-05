@@ -1,0 +1,40 @@
+{
+  "context": {
+    "protocol": "http",
+    "target_url": "https://www.python.org/",
+    "expected_text": "Welcome to Python.org",
+    "max_latency_ms": 10000,
+    "confirmations": 2,
+    "distinct_exits": true,
+    "direct_ips": [
+      "179.125.157.87"
+    ]
+  },
+  "tested": 367,
+  "saved": 0,
+  "failures": {
+    "timeout": 252,
+    "negociacao_proxy": 38,
+    "certificado_invalido": 67,
+    "erro_rede": 1,
+    "conexao_recusada": 9
+  },
+  "sources": {
+    "Spys.one BR": {
+      "tested": 30,
+      "valid": 0,
+      "saved": 0
+    },
+    "FreeProxy.World BR": {
+      "tested": 252,
+      "valid": 0,
+      "saved": 0
+    },
+    "Proxy5 BR": {
+      "tested": 156,
+      "valid": 0,
+      "saved": 0
+    }
+  },
+  "approved": []
+}

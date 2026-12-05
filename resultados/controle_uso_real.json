@@ -1,0 +1,53 @@
+{
+  "context": {
+    "protocol": "http",
+    "target_url": "https://www.python.org/",
+    "expected_text": "Welcome to Python.org",
+    "max_latency_ms": 8000,
+    "confirmations": 2,
+    "distinct_exits": true,
+    "direct_ips": [
+      "179.125.157.87"
+    ]
+  },
+  "tested": 1,
+  "saved": 1,
+  "failures": {},
+  "sources": {
+    "arquivos": {
+      "tested": 1,
+      "valid": 1,
+      "saved": 1
+    }
+  },
+  "approved": [
+    {
+      "ok": true,
+      "latency_ms": 1793.8126000008197,
+      "exit_ip": "91.134.141.4",
+      "error": null,
+      "stage": null,
+      "target_status": 200,
+      "target_url": "https://www.python.org/",
+      "identity_services": [
+        "www.cloudflare.com",
+        "api.ipify.org"
+      ],
+      "samples_ms": [
+        1793.8126000008197,
+        1786.6280999951414
+      ],
+      "median_ms": 1790.2203499979805,
+      "jitter_ms": 7.184500005678274,
+      "content_verified": true,
+      "checked_at": "2026-11-20T06:00:13.081891+00:00",
+      "proxy": "91.134.141.4:3128",
+      "selected": true,
+      "sources": [
+        "arquivos"
+      ],
+      "proxy_url": "http://91.134.141.4:3128",
+      "confirmations": 2
+    }
+  ]
+}

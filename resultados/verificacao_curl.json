@@ -1,0 +1,83 @@
+[
+  {
+    "protocolo": "http",
+    "proxy": "20.98.234.24:8080",
+    "aprovado": true,
+    "ip_saida": "20.98.234.24",
+    "latencia_ms": 661.82,
+    "verificado_utc": "2026-11-20T04:26:18.956549+00:00",
+    "erro": ""
+  },
+  {
+    "protocolo": "http",
+    "proxy": "147.161.162.49:11944",
+    "aprovado": true,
+    "ip_saida": "87.58.105.99",
+    "latencia_ms": 838.86,
+    "verificado_utc": "2026-11-20T04:26:18.913986+00:00",
+    "erro": ""
+  },
+  {
+    "protocolo": "http",
+    "proxy": "147.161.162.49:10029",
+    "aprovado": true,
+    "ip_saida": "87.58.105.99",
+    "latencia_ms": 840.94,
+    "verificado_utc": "2026-11-20T04:26:18.952590+00:00",
+    "erro": ""
+  },
+  {
+    "protocolo": "socks4",
+    "proxy": "159.224.243.185:61303",
+    "aprovado": true,
+    "ip_saida": "159.224.243.185",
+    "latencia_ms": 1943.12,
+    "verificado_utc": "2026-11-20T04:26:20.239134+00:00",
+    "erro": ""
+  },
+  {
+    "protocolo": "socks4",
+    "proxy": "85.105.194.113:4153",
+    "aprovado": true,
+    "ip_saida": "85.105.194.113",
+    "latencia_ms": 1386.58,
+    "verificado_utc": "2026-11-20T04:26:19.715514+00:00",
+    "erro": ""
+  },
+  {
+    "protocolo": "socks4",
+    "proxy": "185.32.4.110:4153",
+    "aprovado": true,
+    "ip_saida": "185.32.4.110",
+    "latencia_ms": 1142.56,
+    "verificado_utc": "2026-11-20T04:26:19.272712+00:00",
+    "erro": ""
+  },
+  {
+    "protocolo": "socks5",
+    "proxy": "109.195.215.208:1080",
+    "aprovado": true,
+    "ip_saida": "109.195.215.208",
+    "latencia_ms": 2094.7,
+    "verificado_utc": "2026-11-20T04:26:20.006686+00:00",
+    "erro": ""
+  },
+  {
+    "protocolo": "socks5",
+    "proxy": "34.131.151.65:1080",
+    "aprovado": true,
+    "ip_saida": "34.131.151.65",
+    "latencia_ms": 2247.22,
+    "verificado_utc": "2026-11-20T04:26:20.311854+00:00",
+    "erro": ""
+  },
+  {
+    "protocolo": "socks5",
+    "proxy": "176.65.132.138:1080",
+    "aprovado": true,
+    "ip_saida": "176.65.132.138",
+    "latencia_ms": 944.73,
+    "verificado_utc": "2026-11-20T04:26:19.014997+00:00",
+    "erro": ""
+  }
+]

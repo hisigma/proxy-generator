@@ -1,0 +1,178 @@
+{
+  "context": {
+    "protocol": "socks4",
+    "target_url": "https://www.python.org/",
+    "expected_text": "Welcome to Python.org",
+    "max_latency_ms": 5000,
+    "confirmations": 2,
+    "distinct_exits": true,
+    "direct_ips": [
+      "179.125.157.87"
+    ],
+    "search": "ampla",
+    "retry_failure_hours": 6
+  },
+  "tested": 151,
+  "saved": 1,
+  "failures": {
+    "certificado_invalido": 19,
+    "conexao_recusada": 2,
+    "negociacao_proxy": 19,
+    "timeout": 109,
+    "erro_rede": 1
+  },
+  "sources": {
+    "ProxyLister BR": {
+      "tested": 17,
+      "valid": 0,
+      "saved": 0
+    },
+    "FreeProxy.World BR (protocolo a confirmar)": {
+      "tested": 20,
+      "valid": 0,
+      "saved": 0
+    },
+    "Privasto BR (protocolo a confirmar)": {
+      "tested": 2,
+      "valid": 0,
+      "saved": 0
+    },
+    "Proxy5 BR (protocolo a confirmar)": {
+      "tested": 10,
+      "valid": 0,
+      "saved": 0
+    },
+    "ProxySpace BR": {
+      "tested": 101,
+      "valid": 1,
+      "saved": 1
+    },
+    "Rola IP BR (protocolo a confirmar)": {
+      "tested": 8,
+      "valid": 0,
+      "saved": 0
+    },
+    "Geonode BR (protocolo a confirmar)": {
+      "tested": 5,
+      "valid": 0,
+      "saved": 0
+    },
+    "Spys.one BR (protocolo a confirmar)": {
+      "tested": 22,
+      "valid": 0,
+      "saved": 0
+    },
+    "Proxifly BR (protocolo a confirmar)": {
+      "tested": 31,
+      "valid": 0,
+      "saved": 0
+    },
+    "Databay BR (protocolo a confirmar)": {
+      "tested": 1,
+      "valid": 0,
+      "saved": 0
+    },
+    "monosans BR (protocolo a confirmar)": {
+      "tested": 3,
+      "valid": 0,
+      "saved": 0
+    },
+    "ProxyNova BR (protocolo a confirmar)": {
+      "tested": 8,
+      "valid": 0,
+      "saved": 0
+    },
+    "FreeProxy.World BR": {
+      "tested": 91,
+      "valid": 1,
+      "saved": 1
+    },
+    "Privasto BR": {
+      "tested": 4,
+      "valid": 0,
+      "saved": 0
+    },
+    "monosans BR": {
+      "tested": 20,
+      "valid": 0,
+      "saved": 0
+    },
+    "Proxifly BR": {
+      "tested": 29,
+      "valid": 1,
+      "saved": 1
+    },
+    "Proxy5 BR": {
+      "tested": 48,
+      "valid": 0,
+      "saved": 0
+    },
+    "ProxyScrape BR": {
+      "tested": 1,
+      "valid": 0,
+      "saved": 0
+    },
+    "Rola IP BR": {
+      "tested": 6,
+      "valid": 0,
+      "saved": 0
+    },
+    "Geonode BR": {
+      "tested": 4,
+      "valid": 0,
+      "saved": 0
+    },
+    "ProxyLister BR (protocolo a confirmar)": {
+      "tested": 1,
+      "valid": 0,
+      "saved": 0
+    },
+    "Databay BR": {
+      "tested": 1,
+      "valid": 0,
+      "saved": 0
+    },
+    "proxyo2 BR": {
+      "tested": 1,
+      "valid": 0,
+      "saved": 0
+    },
+    "ProxySpace BR (protocolo a confirmar)": {
+      "tested": 1,
+      "valid": 0,
+      "saved": 0
+    }
+  },
+  "approved": [
+    {
+      "ok": true,
+      "latency_ms": 3484.3640999999934,
+      "exit_ip": "179.189.253.193",
+      "error": null,
+      "stage": null,
+      "target_status": 200,
+      "target_url": "https://www.python.org/",
+      "identity_services": [
+        "www.cloudflare.com",
+        "api.ipify.org"
+      ],
+      "samples_ms": [
+        3484.3640999999934,
+        537.6656999999341
+      ],
+      "median_ms": 2011.0148999999637,
+      "jitter_ms": 2946.6984000000593,
+      "content_verified": true,
+      "checked_at": "2026-11-20T15:02:21.013791+00:00",
+      "proxy": "179.189.253.193:5432",
+      "selected": true,
+      "sources": [
+        "FreeProxy.World BR",
+        "ProxySpace BR",
+        "Proxifly BR"
+      ],
+      "proxy_url": "socks4://179.189.253.193:5432",
+      "confirmations": 2
+    }
+  ]
+}

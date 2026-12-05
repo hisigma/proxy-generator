@@ -1,0 +1,2 @@
+﻿proxy_url,exit_ip,latency_ms,median_ms,jitter_ms,confirmations,target_status,sources,checked_at
+http://91.134.141.4:3128,91.134.141.4,1793.8126000008197,1790.2203499979805,7.184500005678274,2,200,arquivos,2026-11-20T06:00:13.081891+00:00
